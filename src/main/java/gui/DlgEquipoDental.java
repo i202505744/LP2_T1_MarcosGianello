@@ -379,7 +379,7 @@ public class DlgEquipoDental extends JDialog implements ActionListener {
 			limpiar();
 			
 		} catch (Exception e) {
-			mensajeError("Hubo un error en la transacción");
+			mensajeError("Hubo un horror");
 			e.printStackTrace();
 		} finally {
 			manager.close();
